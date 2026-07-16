@@ -1,0 +1,1 @@
+Exact-revision GitHub App checkout fixture.
