@@ -1,4 +1,4 @@
-def transfer_money(
+def transfer_money_2(
     accounts: dict[str, float], sender: str, receiver: str, amount: float
 ) -> bool:
     if sender not in accounts or receiver not in accounts:
